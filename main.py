@@ -50,11 +50,10 @@ def main():
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
-                pygame.quit()
 
         display.fill(pygame.Color("cyan"))
 
-        display.blit(img, pygame.mouse.get_pos())
+        display.blit(img_scaled, pygame.mouse.get_pos())
 
         tex = ctx.texture(
             display.get_size(), 4, display.get_buffer()
@@ -75,6 +74,8 @@ def main():
         tex.release()
 
         clock.tick(60)
+
+    pygame.quit()
 
     print("Hello from learn-moderngl!")
 
