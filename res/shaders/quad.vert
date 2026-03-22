@@ -9,7 +9,7 @@ void main() {
     mat2 mat = mat2(1.0);
     float angle = radians(10.0);
     mat2 rot = mat2(
-        cos(angle), -sin(angle), sin(angle), cos(angle)
+        cos(angle), sin(angle), -sin(angle), cos(angle)
     );
     gl_Position = vec4(rot * mat * a_pos, 0.0, 1.0);
     v_tex_coord = a_tex_coord;
